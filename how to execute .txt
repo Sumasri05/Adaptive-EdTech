@@ -1,0 +1,12 @@
+Step-by-Step Guide to Using the Streamlit App
+First, make sure:
+You've ran:
+uvicorn main:app --reload (in backend/)
+streamlit run app.py (in frontend/)
+Both are running properly
+
+1. Dashboard
+Purpose: View learner profile information
+Input:
+User ID (text input box)
+Example: learner123
